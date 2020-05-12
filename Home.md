@@ -25,7 +25,15 @@ The analysis should be mobile. Mobility of compute is defined as the ability to 
 
 **Key takeaway - we need to capture the computational environment. There are different methods for doing this. THe Turing Institute has set out different methods along with pros and cons.  https://the-turing-way.netlify.app/reproducible_environments/reproducible_environments.html**
 
-4)
+4) Notebook 5 contains code on JSON formats. JSON files result from webscaping. Will need to come back to this as haven't worked with JSON formats much before.
+
+5) Key points for documenting your workflow:
+
+a)Tell us about your software
+b) Tell us about your data
+c) Show us how you prepped/processed your data
+d) Show the analysis
+e) Save the work openly.
 
 4)
 
