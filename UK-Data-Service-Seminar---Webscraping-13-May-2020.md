@@ -1,0 +1,1 @@
+Webscraping - is a computational technique for capturing information stored on a web page. "Computational" is the key word, as it is possible to perform this task manually, though that carries considerable disadvantages in terms of accuracy and labour resource.
