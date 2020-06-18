@@ -55,6 +55,7 @@ Take 2
 
 Recommendation for tutorial for staring out
 Daveluo - zanzibar/tz - geofastai tutorial
+https://github.com/daveluo/zanzibar-aerial-mapping
 
 ## More links and refs
 
