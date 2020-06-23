@@ -16,6 +16,8 @@ The Jupyter Notebooks are found https://github.com/UKDataServiceOpen/comp-soc-sc
 
 Let us change our traditional attitude to the construction of programs: Instead of imagining that our main task is to instruct a computer what to do, let us concentrate rather on explaining to human beings what we want a computer to do.
 
+Basically we need to be mindful that humans need to read the code to improve it and work with it! Not just computers!
+
 * Webscraping Example - from Australian charity commission website. Nice functional code. Need to come back to this and use as a starting point and learn from it.
 
 * Useful section on Computational Environment. Computational environments tend to be unique: for example, you may have different software applications installed on your machine compared to a colleage; or some machines in your computer lab run Windows 10, others Windows 7. This customisability presents considerable challenges for conducting, sharing and reproducing scientific work. In the words of the Turing Institute:[5]
