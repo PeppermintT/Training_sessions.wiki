@@ -2,11 +2,11 @@
 
 I was really interested in this because of the emphasis on documenting workflow. Presenters worked in a Jupyter Notebook environment and walked through the Big 5 topics.
 
- 1.Thinking computationally
- 2.Writing code
- 3.Computational environments
- 4.Manipulating structured and unstructured data
- 5. Reproducibility of the scientific workflow
+*  1.Thinking computationally
+*  2.Writing code
+*  3.Computational environments
+*  4.Manipulating structured and unstructured data
+*  5. Reproducibility of the scientific workflow
 
 The Jupyter Notebooks are found https://github.com/UKDataServiceOpen/comp-soc-sci/tree/master/code
 
