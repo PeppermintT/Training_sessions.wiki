@@ -43,3 +43,44 @@ Every fortnight 10k links are changed on dot gov with a ML algorithm.
 
 Developing dot gov user accounts to personalise the journey.
 
+## Training weakly supervised image segmentation models by combining different types of labels
+UK Hydrographic Office
+Pascal Phillip   Thomas Redfern
+
+Labels - full segmenation or sparse segmentation
+I lost the plot here.
+
+### DSTL - Machine Learning with limited data
+  - Few short learning
+ -Zero shot learning uses semantic descriptions in stead of labelled training data to train the model
+Zero shot approaches:
+ - attribute based learning;
+ - ontology embedding
+-semantic word embedding
+
+Active learning
+ -reduce the amount of labelling required by selecting the most informative examples
+- it's a query stratey not an ML strategy.
+ - can be implemented in sci kit learn
+
+DSTL AI fest in 2 weeks - handbook......
+
+## Optimising trade negotiations with NLP
+Faisal
+
+ - draft agreement received by UK - what's the impact? have I seen this before? (policy and legal)
+- turn unstructred documents into a structred dataset
+ - github repo - xml -  mappingtreaties / tota
+
+ - Text similarity algorithms
+ - comp on article level
+ - use cosine similarity
+-put each article into vectors based on words (stemming and lemmatision made little diff - structure v. tight)
+ - Tools
+  - N-grams
+ - Parts of speech
+ - TF - IDF
+ - TF - IDF + LSA
+
+
+
