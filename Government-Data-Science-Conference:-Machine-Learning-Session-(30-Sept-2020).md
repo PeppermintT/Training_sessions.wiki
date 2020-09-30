@@ -19,7 +19,7 @@ Limitation of GA is you can see page some one came from, but not more of the jou
 
 * Process Mining - fuzzy miner to disregard the least frequent journey
 
-* Pattern Mining - academic tool - Maki (spelling?) - allows search for patterns to refine behaviour. Also possible to search for behaviour between two points. Eg Maki lets us visualise and analyse how users reach the step by step re company formation.
+* Pattern Mining - academic tool - Maki (spelling?) - allows search for patterns to refine behaviour. Also possible to search for behaviour between two points. Eg Maqui lets us visualise and analyse how users reach the step by step re company formation. (Alpha Gov github page)
 
 NLP technique
 doc2vec
@@ -37,4 +37,9 @@ Limitation - we need to have a small number of documents than the number of word
 Cognitive Models
  - of web navigation.
 Eg: Information foraging. How animals look for food = how people look for info. New computational models keep being built on it. nngroup.com
+
+Cost effective pattern mining - technique
+Every fortnight 10k links are changed on dot gov with a ML algorithm.
+
+Developing dot gov user accounts to personalise the journey.
 
