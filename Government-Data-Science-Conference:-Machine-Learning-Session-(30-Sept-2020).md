@@ -17,7 +17,24 @@ Presenter Duncan Garmonsway, GDS & Daisy Wain, GDS (gov.uk team)
 Google analytics, use Google BigQuery to try and visualise whole journery.
 Limitation of GA is you can see page some one came from, but not more of the journey - v. segmented.
 
-Process Mining - fuzzy miner to disregard the least frequent journey
-Pattern Mining - academic tool - Maki (spelling?) - allows search for patterns to refine behaviour. Also possible to search for behaviour between two points. Eg Maki lets us visualise and analyse how users reach the step by step re company formation.
+* Process Mining - fuzzy miner to disregard the least frequent journey
 
-`* ```
+* Pattern Mining - academic tool - Maki (spelling?) - allows search for patterns to refine behaviour. Also possible to search for behaviour between two points. Eg Maki lets us visualise and analyse how users reach the step by step re company formation.
+
+NLP technique
+doc2vec
+- created a fixed lenth documentation in a vector format
+-useful as a feature in downstream modelling
+ - how do we make user journey data look like text data?
+
+Conceptually
+one page = 1 word
+3 pages = 3 words
+whole journey = 1 document
+
+Limitation - we need to have a small number of documents than the number of words. Vocab matters. dot gov has almost as many pages as there are words in the English language
+
+Cognitive Models
+ - of web navigation.
+Eg: Information foraging. How animals look for food = how people look for info. New computational models keep being built on it. nngroup.com
+
