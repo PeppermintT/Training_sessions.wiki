@@ -2,7 +2,7 @@
 Annie Howard, HO ML Lead Data Scientist
 
 ## Gov.uk  - user journeys
-Presenter Duncan Garmonsawy, GDS & Daisy Wain, GDS (gov.uk team)
+Presenter Duncan Garmonsway, GDS & Daisy Wain, GDS (gov.uk team)
 
 * helping people understand govt & helping government understand people
 * How did your users get here?
@@ -10,5 +10,14 @@ Presenter Duncan Garmonsawy, GDS & Daisy Wain, GDS (gov.uk team)
  - Click through and bounce rates hard to interpret - eg people might have been able to do what they wanted but we don't know waht it was.
  - Google funnels don't help us interpret the complexity of what's going on.
  - Supervised learning model tried.
+
+* Pattern and process mining
+ - Aim - make it as easy as poss to start a business in the UK. 
+
+Google analytics, use Google BigQuery to try and visualise whole journery.
+Limitation of GA is you can see page some one came from, but not more of the journey - v. segmented.
+
+Process Mining - fuzzy miner to disregard the least frequent journey
+Pattern Mining - academic tool - Maki (spelling?) - allows search for patterns to refine behaviour. Also possible to search for behaviour between two points. Eg Maki lets us visualise and analyse how users reach the step by step re company formation.
 
 `* ```
