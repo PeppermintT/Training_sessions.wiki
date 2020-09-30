@@ -66,7 +66,9 @@ Active learning
 DSTL AI fest in 2 weeks - handbook......
 
 ## Optimising trade negotiations with NLP
-Faisal
+Faisal Samin
+Fruzsina Gajdos
+
 
  - draft agreement received by UK - what's the impact? have I seen this before? (policy and legal)
 - turn unstructred documents into a structred dataset
@@ -81,6 +83,16 @@ Faisal
  - Parts of speech
  - TF - IDF
  - TF - IDF + LSA
+ ### Matching articles
+Measures for similarity - cosine similarity, jaro winkler, levenstein
+Built FTA comparison tool - enter texta and find most similar articles to enable comparion. (using cosine similarity) -rank in order of similarity
+Looks very clever
 
+FTA similarity score - can we aggregate to country?
+Using supervised methods to identify non tariff trade barriers.
 
+All analysis in R
+Internal AWS powered server
+Doc store software -
 
+Polysemy is where a single word has multiple meanings.
