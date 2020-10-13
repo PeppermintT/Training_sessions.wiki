@@ -21,3 +21,5 @@ https://www.isdscotland.org/About-ISD/Methodologies/_docs/Reproducible_Analytica
 # Section 2 Choose Your RAP Battle Wisely
 
 * Core principle is do not repeat yourself. If you find yourself doing repeatable tasks (eg cut and paste) this is RAPable.
+* In terms of the inputs we are aiming for minimal tidy data.
+ "Tidydatasets provide a standardized way to link the structure of a dataset (its physical layout)with its semantics (its meaning). 
