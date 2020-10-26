@@ -9,4 +9,4 @@ Output - databricks notebook.
 
 23/10/2020 - finished working through the functions chapter  in MJ python book
 
-26/10/2020
+26/10/2020 - returned to working out how to create a function that iterates over a dataframe. Some success. Next I need to work out how I can use the output to visualise it - Basically I want to be able to get a visual picture of how many variation there is my column variables at a glance.
