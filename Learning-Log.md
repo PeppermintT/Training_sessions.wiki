@@ -12,3 +12,5 @@ Output - databricks notebook.
 26/10/2020 - returned to working out how to create a function that iterates over a dataframe. Some success :-) Next I need to work out how I can use the output to visualise it - Basically I want to be able to get a visual picture of how many variation there is my column variables at a glance. 1.25 hour
 
 27/10/2020 - completed Leading Lean sections 7 and 8. Notes key points in one note, completed quiz and did feedback from. Completed reflection exercise. 3 hours.
+
+28/10/2020 - worked through NTLK chapters 1 and 2 and identified list of  NLP concepts. Started spreadsheet setting out how I might apply these concepts to WO text data.
