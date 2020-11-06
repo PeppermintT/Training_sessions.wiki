@@ -19,3 +19,7 @@ Output - databricks notebook.
 Ideas for how to implement:
 1) NLP project - discussed with AW  - we inherited this project  - and decided we need to go back to customers and be clearer on what they want the classifier to do for them in terms of their workflow.
 2) This gave me more clarity on why the xx project is such a struggle - no clarity on customer or problem statement. This means the paper for Y needs to recommend next steps that gives us more clarity on both. Not sure how I am going to do that yet.
+
+3/11/2020 - Attended workshop on TfL's new Motion transport model. Lots of this was over my head - however I did learn a bit more about the difference between a demand model and an assignment model and why you need both in a transport model. How am I going to use it: Not sure yet, am not a transport modeller however I do want to understand how TfL comes up with forecasts.
+
+5/11/2020 - Intro to R workshop. I knew some of this stuff but I haven't used R in ages. It was fab to get the resources to work through a TfL example with data and code. How to apply: Buddy up with HF and see how we get on working through the code and talk about how this could be applied to other areas of our work.
