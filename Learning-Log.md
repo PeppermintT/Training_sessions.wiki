@@ -23,3 +23,14 @@ Ideas for how to implement:
 3/11/2020 - Attended workshop on TfL's new Motion transport model. Lots of this was over my head - however I did learn a bit more about the difference between a demand model and an assignment model and why you need both in a transport model. How am I going to use it: Not sure yet, am not a transport modeller however I do want to understand how TfL comes up with forecasts.
 
 5/11/2020 - Intro to R workshop. I knew some of this stuff but I haven't used R in ages. It was fab to get the resources to work through a TfL example with data and code. How to apply: Buddy up with HF and see how we get on working through the code and talk about how this could be applied to other areas of our work.
+
+10/11 - Analyst Conference
+
+
+w/c  16 Nov - Good progress on using the Lean DEFINE stage to structure recommendations and next steps for my paper. I was kicking myself slightly as I felt that I could have written the paper some weeks earlier. Then again the recommendation did get accepted by two senior people who hadn't been pulling in the same direction. Whether the paper goes up the line is a separate issue. If this goes further, I get the chance to try and apply more concepts and tools from the DEFINE stage of Lean.
+
+Also drafted a plan for next steps on the NLP work agreeing it and splitting it between colleague and myself. I built in time and stages to reflect where I was at in my learning (eg dataset build time and getting familiar with the database). LM agreed no problem. So there is a lesson there in how I approach large, slightly overwhelming tasks to break them down and ensure I get the learning as part of the journey to deliverables and outputs.
+
+w/c 23 Nov
+ - Identifying variables, learning about M and E via data extraction tool.
+-
