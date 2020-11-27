@@ -129,6 +129,8 @@ A DataFrame is immutable.
 The spark session is the single entry point to all DataFrame API functionality. 
 Automatically created in a Databricks notebook as the variable spark.
 
+Lab - notebook 1.3
+
 
 
 
