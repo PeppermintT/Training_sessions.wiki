@@ -189,7 +189,11 @@ Hmm, not sure I like this analogy.
 Narrow transformations: select, filter, cast, union
 Wide transformations: distinct, groupBy, sort, join
 
+Shuffle introduces stage boundaries between narrow and wide transformation.
+The concept is a shuffle write and a shuffle read. This means it needs to write the data out in memory. So subsequnet executions can reuse shuffle files.
 
+Cache can be used to explicitly achieve the same thing.
+So if we add a "cache read", the subsequent iterations draw on the cached data.
 
 
 
