@@ -6,6 +6,17 @@ Holly's mission: a more representative group of people solving the world's tough
 
 Spark is 10 years old. 100's of thousands of use across the world. Can be accessed via Python and SQL; also R and Scala. We won't touch on all languages, mainly python and SQL.
 
+# Course objectives
+0) demystify buzzwords
+1) identify core features of spark
+2) Describe how data frames are created and evaluated in spark
+3) apply the dataframe API to process and analyse data
+4) Demonstrate how spark is optimased and  executed on a cluster
+
+## 0) Intro and Buzzwords
+
+
+
 
 
 
