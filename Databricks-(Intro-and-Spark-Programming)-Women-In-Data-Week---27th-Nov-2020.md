@@ -20,8 +20,21 @@ The story about the Cloud is about Black Friday (not sure if true or urban myth)
 Cloud - not just about "someone else's computer"; it's about being able to customise what we want/need. (Illustrate with AWS storefront ikons). 
 Main players: AWS, Azure, Google Cloud, Alibaba Cloud, IBM cloud.
 
-Before the cloud: getting space on IT rack to run a model took 6 weeks (not including business case time). This is a Lloyds Bank example. Impossible to iterate; inflexible on configuration.Upfront requirements. Security owned by IT dept. Tribal tech knowledge.
-Now: grumble at 30 min wait. Rapid delivery and iteration. Buckets of credits. Shared security model. Free training for all.
+### Before the cloud: 
+* getting space on IT rack to run a model took 6 weeks (not including business case time). This is a Lloyds Bank example. 
+* Impossible to iterate; 
+* inflexible on configuration.
+* Upfront requirements. 
+* Security owned by IT dept. 
+* Tribal tech knowledge.
+### Now: 
+* grumble at 30 min wait. 
+* Rapid delivery and iteration. 
+* Buckets of credits. 
+* Shared security model. 
+* Free training for all.
+
+Holly recommends Azure Free training courses (she would, she works for Microsoft). Classic Friday afternoon courses with good hands on experience. (Google & AWS also good).
 
 
 
