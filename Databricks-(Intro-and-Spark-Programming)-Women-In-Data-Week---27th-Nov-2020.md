@@ -36,6 +36,23 @@ Main players: AWS, Azure, Google Cloud, Alibaba Cloud, IBM cloud.
 
 Holly recommends Azure Free training courses (she would, she works for Microsoft). Classic Friday afternoon courses with good hands on experience. (Google & AWS also good).
 
+The Cloud for Data People
+
+### Storage and Data Warehouses
+* Azure Data Lake Storage (ADLS)
+* Binary large object (BLOB)
+* SQL DW
+
+### Compute
+* VMs
+* Azure Kubernetes Service
+
+### DS
+* Databricks
+* Azure ML
+* Power BI
+(I have not listed the AWS and Google equivalents - we're a Microsoft org)
+
 
 
 
