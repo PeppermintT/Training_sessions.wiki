@@ -177,7 +177,19 @@ This means UDFs need to be vectorised in order to not be mega slow. DOn't do a r
 
 #Spark Architecture
 
-### Spark 3.1
+Analogy:
+Cluster = classroom
+Driver = teachroom
+Executor = desk with two students
+Core = 1 student
+
+Hmm, not sure I like this analogy.
+
+
+Narrow transformations: select, filter, cast, union
+Wide transformations: distinct, groupBy, sort, join
+
+
 
 
 
