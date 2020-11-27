@@ -132,6 +132,24 @@ Automatically created in a Databricks notebook as the variable spark.
 Lab - notebook 1.3
 
 
+## 1.4 Reader and Writer
+* You normally bookend your pipeline with a read and write.
+* CSV is readable by lots of programmes, poorly optimised for big data
+* Parquet is good tool of choice. Columnar storage. Not readable by humans. Has a meta file  which helps infer a schema. Harder to corrupt - you can't just open and modify it.
+* Delta is a file format that sits on top of parquet. Designed to be used by Apache Spark to build robust data lakes.
+
+DataFrame reader/ writer is the interface used to load from or write to a DataFrame from external storage systems.
+
+User defined schemas help improve performance as
+* Do Lab 1.4
+
+## DataFrame & Columns
+
+* slide comparing python and scale syntax
+* You can create cols from an expression (Eg add up, multiply)
+
+*Do Lab 1.5
+
 
 
 
