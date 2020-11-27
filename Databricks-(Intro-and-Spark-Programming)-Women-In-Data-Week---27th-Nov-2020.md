@@ -113,6 +113,21 @@ A DataFrame is a distributed collection of data grouped into name columns.
 A spark DF can be split up and sent to different workers.
 A pandas dataframe is fat and heavy and can't be split.
 
+Two types of methods with spark DataFrames: actions and transformations
+
+### DataFrame actions are methods that trigger computation.
+df.count(), df.collect(), df.show() forces spark to run
+
+
+### DataFrame transformations are methods that return a new DataFrame and are lazily evaluated
+
+The .show() forces spark to evaluate
+
+A DataFrame is immutable.
+
+## SparkSession
+The spark session is the single entry point to all DataFrame API functionality. 
+Automatically created in a Databricks notebook as the variable spark.
 
 
 
