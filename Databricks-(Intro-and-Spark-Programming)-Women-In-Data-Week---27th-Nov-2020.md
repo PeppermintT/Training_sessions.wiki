@@ -62,7 +62,24 @@ The Cloud for Data People
 * Docker: have you ever spent 100 years setting up things for a new colleague (massive faff!). Docker is basically a way of building a blue print for this and installing it everywhere.
 * CICD (continuous integration and continuous deployment) - managing the lifecycle of your code and ensuring version controls are managed/maintained. Way to encourage
 
+## 
+Databricks Ecosystem: a unified data analytics platform for accelerating innovation across data engineering, data science and analytics
+* ML flow - does tracking and model mgt. (This helps collaborative working)
+* If you love pandas leaping to spark is a challenge; koalas can help.
+* Redash - way of visualising colossal data. 
+* DeltaLake - you can time travel with this data and look at thing and how they changed. Possibly also helps with asset compliance.
+* Databricks competitors are: 
 
+### Four challenges for unlocking business value:
+* Data is messy siloed and slow
+* ML is hard. Production is harder.
+* BI is limited to a fraction of data (so true and often we don't even know sample vs population!! argh!)
+* Lack of enterprise readiness. (v. true for us!)
+
+## Apache Spark
+ - standard unified analytics engine for Big Data processing
+ - largest open source project
+ - benefits: fast (faster than hadoop); easy to use; designed for throughput; unified
 
 
 
