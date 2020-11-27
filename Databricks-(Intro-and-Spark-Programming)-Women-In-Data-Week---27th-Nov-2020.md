@@ -204,7 +204,8 @@ Best practice for caching:
 
 # 3.3 Query Optimisation
 
-Dataset takes up way more space when cached.
+Spark UI tab useful to see the stages.
+
 
 
 
