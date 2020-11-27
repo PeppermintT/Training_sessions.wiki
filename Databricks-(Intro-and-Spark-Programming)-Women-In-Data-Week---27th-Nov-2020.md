@@ -51,7 +51,17 @@ The Cloud for Data People
 * Databricks
 * Azure ML
 * Power BI
-(I have not listed the AWS and Google equivalents - we're a Microsoft org)
+
+(I have not listed the AWS and Google equivalents - we're a Microsoft org. Basically AWS and Google have competitor products for all of these. And other companies will do as well).
+
+## Apache Spark
+* Holly showed Apache spark github pages and explained the principles of open source.
+
+## Buzzwords ( Holly opened up to all in chat to demystify)
+* Distributed computing: When we have compute, we don't get a bigger machine, we add bigger machines. This is called scaling horizontally (more detail later)
+* Docker: have you ever spent 100 years setting up things for a new colleague (massive faff!). Docker is basically a way of building a blue print for this and installing it everywhere.
+* CICD (continuous integration and continuous deployment) - managing the lifecycle of your code and ensuring version controls are managed/maintained. Way to encourage
+
 
 
 
