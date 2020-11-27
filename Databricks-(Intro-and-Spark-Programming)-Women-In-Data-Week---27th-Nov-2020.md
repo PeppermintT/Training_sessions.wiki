@@ -166,9 +166,18 @@ There are lots of patterns. There is a symbol for era and all sort of wierd time
 Explode function for each item in array (sounds cool).
 
 
+# 2.5 User Defined Functions
+* Custom transformation function
+* Spark struggles to look inside and optimise.
+* It will run on driver node. Slow and expensive.
+* It must be serialised and sent to executors.
 
+Recap: what's happening under the hood. - Optimiser  -RDD - Executor.
+This means UDFs need to be vectorised in order to not be mega slow. DOn't do a row at a time UDF. It takes a long time.
 
+#Spark Architecture
 
+### Spark 3.1
 
 
 
