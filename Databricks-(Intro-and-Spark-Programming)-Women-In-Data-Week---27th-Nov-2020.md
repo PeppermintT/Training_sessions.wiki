@@ -62,7 +62,7 @@ The Cloud for Data People
 * Docker: have you ever spent 100 years setting up things for a new colleague (massive faff!). Docker is basically a way of building a blue print for this and installing it everywhere.
 * CICD (continuous integration and continuous deployment) - managing the lifecycle of your code and ensuring version controls are managed/maintained. Way to encourage
 
-## 
+## 1) Core features of Spark
 Databricks Ecosystem: a unified data analytics platform for accelerating innovation across data engineering, data science and analytics
 * ML flow - does tracking and model mgt. (This helps collaborative working)
 * If you love pandas leaping to spark is a challenge; koalas can help.
@@ -80,6 +80,22 @@ Databricks Ecosystem: a unified data analytics platform for accelerating innovat
  - standard unified analytics engine for Big Data processing
  - largest open source project
  - benefits: fast (faster than hadoop); easy to use; designed for throughput; unified
+
+### Spark API
+* There is Spark SQL and DataFrames; Streeming and MLLlib.
+* Lots of abstraction. (Some of this went over my head).
+* Core API which is how I interact: SQL, Python, R, Scala, Java (focus on SQL and Python)
+
+### Spark Execution
+* Each action is a "job"; broken into stages and tasks. 
+* Spark unpacks them and works out how to run them to complete a job.
+
+Spark Cluster Architecture helps us understand what a 
+* Think of this as a box of computation. 
+* The driver is responsible for how your code runs.
+* retaining, chunking up, sending to different "workers". The drive is the "brain" of the operation.
+* Fixed number of executors at any one point. Spark partitions are used to partition.
+* Executor carries out work assigned by driver. Each executor has a number slots which in turn get a task running in them.
 
 
 
