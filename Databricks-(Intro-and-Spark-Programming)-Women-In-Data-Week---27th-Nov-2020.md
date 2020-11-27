@@ -97,7 +97,15 @@ Databricks Ecosystem: a unified data analytics platform for accelerating innovat
 * Fixed number of executors at any one point. Spark partitions are used to partition.
 * Executor carries out work assigned by driver. Each executor has a number slots which in turn get a task running in them.
 
-### Case Study
+### Work through Notebook 1.2
+
+## Spark SQL
+
+Spark SQL is a module used for structured data processing with multiple interfaces.
+H showed examples of SQL and Spark SQL syntax.
+
+Spark SQL exectues all queries on the same engine. (SQL Queries; Python DataFrame API; Scale DataFrame API)
+I type "select *"....this goes to spark engine...spark takes it and works out the best way to optimise the query plans. It goes and makes RDDs (resilient distributed datasets) which then go and be executed.
 
 
 
