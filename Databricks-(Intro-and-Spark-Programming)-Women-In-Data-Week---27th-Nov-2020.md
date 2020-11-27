@@ -93,11 +93,13 @@ Databricks Ecosystem: a unified data analytics platform for accelerating innovat
 ### Spark Clusters (The main concepts of how a Spark Cluster work.)
 * Think of this as a box of computation. 
 * The driver is responsible for how your code runs.
-* retaining, chunking up, sending to different "workers". The drive is the "brain" of the operation.
+* retaining, chunking up, sending to different "workers". The driver is the "brain" of the operation.
 * Fixed number of executors at any one point. Spark partitions are used to partition.
 * Executor carries out work assigned by driver. Each executor has a number slots which in turn get a task running in them.
 
 ### Case Study
+
+
 
 
 
