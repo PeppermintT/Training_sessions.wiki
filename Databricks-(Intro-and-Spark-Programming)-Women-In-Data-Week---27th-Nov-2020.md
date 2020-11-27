@@ -104,8 +104,14 @@ Databricks Ecosystem: a unified data analytics platform for accelerating innovat
 Spark SQL is a module used for structured data processing with multiple interfaces.
 H showed examples of SQL and Spark SQL syntax.
 
-Spark SQL exectues all queries on the same engine. (SQL Queries; Python DataFrame API; Scale DataFrame API)
-I type "select *"....this goes to spark engine...spark takes it and works out the best way to optimise the query plans. It goes and makes RDDs (resilient distributed datasets) which then go and be executed.
+Spark SQL executes all queries on the same engine. (SQL Queries; Python DataFrame API; Scale DataFrame API)
+I type "select *"....this goes to spark engine...spark takes it and works out the best way to optimise the query plans. It goes and makes RDDs (resilient distributed datasets) which then go and get executed.
+
+## DataFrames
+
+A DataFrame is a distributed collection of data grouped into name columns.
+A spark DF can be split up and sent to different workers.
+A pandas dataframe is fat and heavy and can't be split.
 
 
 
