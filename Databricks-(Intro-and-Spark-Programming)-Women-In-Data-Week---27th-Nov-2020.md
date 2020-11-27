@@ -183,7 +183,7 @@ Driver = teachroom
 Executor = desk with two students
 Core = 1 student
 
-Hmm, not sure I like this analogy.
+Hmm, not sure I like this analogy. It's a bit wierd......
 
 
 Narrow transformations: select, filter, cast, union
@@ -193,7 +193,18 @@ Shuffle introduces stage boundaries between narrow and wide transformation.
 The concept is a shuffle write and a shuffle read. This means it needs to write the data out in memory. So subsequnet executions can reuse shuffle files.
 
 Cache can be used to explicitly achieve the same thing.
+Caching is basically storing in the cluster.
 So if we add a "cache read", the subsequent iterations draw on the cached data.
+
+Best practice for caching:
+* don't cache unless you're sure the DataFrame will be used multiple times.
+* Omit unneeded cols to reduce the storage footprint
+* After calling cache() ensure all partitions are accessed with last action eg.count
+* Evict DataFrame from cache with no longer needed.
+
+# 3.3 Query Optimisation
+
+Dataset takes up way more space when cached.
 
 
 
