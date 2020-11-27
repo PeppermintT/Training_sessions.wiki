@@ -206,7 +206,16 @@ Best practice for caching:
 
 Spark UI tab useful to see the stages.
 
+#Questions
+When to use Spark and when not?
+Big chunky data; and nested stuff and image and video stuff.
+Don't use it for small data.
 
+##Keep learning
+ - get familiar wtih the skills that are useful for my type of work.
+ - carve it out for what is good for me.
+ - more general knowledge - OReilly book to download, spark 3.0 updated; more solid foundations.
+ - This was meant to be a 2 day course, so you went quickly!
 
 
 
