@@ -7,13 +7,21 @@ Holly's mission: a more representative group of people solving the world's tough
 Spark is 10 years old. 100's of thousands of use across the world. Can be accessed via Python and SQL; also R and Scala. We won't touch on all languages, mainly python and SQL.
 
 # Course objectives
-0) demystify buzzwords
+0) Intro & Demystify buzzwords
 1) identify core features of spark
 2) Describe how data frames are created and evaluated in spark
 3) apply the dataframe API to process and analyse data
-4) Demonstrate how spark is optimased and  executed on a cluster
+4) Demonstrate how spark is optimised and  executed on a cluster
 
 ## 0) Intro and Buzzwords
+
+### Cloud Ecosystem
+The story about the Cloud is about Black Friday (not sure if true or urban myth). Black Friday - a big online shopping day pushed demand up for ONE DAY. Rest of the year it sat idle. This let to idea of infrastructure as a service. This is how AWS started offering this service.
+Cloud - not just about "someone else's computer"; it's about being able to customise what we want/need. (Illustrate with AWS storefront ikons). 
+Main players: AWS, Azure, Google Cloud, Alibaba Cloud, IBM cloud.
+
+Before the cloud: getting space on IT rack to run a model took 6 weeks (not including business case time). This is a Lloyds Bank example. Impossible to iterate; inflexible on configuration.Upfront requirements. Security owned by IT dept. Tribal tech knowledge.
+Now: grumble at 30 min wait. Rapid delivery and iteration. Buckets of credits. Shared security model. Free training for all.
 
 
 
