@@ -157,6 +157,13 @@ User defined schemas help improve performance as
 * There are lots of built in functions. (Use the documentation!)
 * Approx_count_distinct is useful (never encountered this before)
 
+# 2.2 Dattimes
+Not covered in detail by Holly. There's a notebook.
+There are lots of patterns. There is a symbol for era and all sort of wierd times.
+
+### Complex Functions
+2.3 String Functions
+Explode function for each item in array (sounds cool).
 
 
 
