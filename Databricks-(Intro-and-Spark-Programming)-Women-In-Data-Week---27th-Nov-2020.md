@@ -90,12 +90,14 @@ Databricks Ecosystem: a unified data analytics platform for accelerating innovat
 * Each action is a "job"; broken into stages and tasks. 
 * Spark unpacks them and works out how to run them to complete a job.
 
-Spark Cluster Architecture helps us understand what a 
+### Spark Clusters (The main concepts of how a Spark Cluster work.)
 * Think of this as a box of computation. 
 * The driver is responsible for how your code runs.
 * retaining, chunking up, sending to different "workers". The drive is the "brain" of the operation.
 * Fixed number of executors at any one point. Spark partitions are used to partition.
 * Executor carries out work assigned by driver. Each executor has a number slots which in turn get a task running in them.
+
+### Case Study
 
 
 
