@@ -150,6 +150,14 @@ User defined schemas help improve performance as
 
 *Do Lab 1.5
 
+# 2.1 Aggregation
+
+### groupBy in a distributed setting
+* Data gets seperated to workers, sent by driver. A parial calculation will take a while longer to run.
+* There are lots of built in functions. (Use the documentation!)
+* Approx_count_distinct is useful (never encountered this before)
+
+
 
 
 
